@@ -21,4 +21,5 @@ Introduce business problem and explain what kind of application participants wil
 # Technical blueprint & announcement for topic for first meetup - 30min
 Showcase technical blueprint, explain logical parts and reasons for structuring. Any complication that's done for the sake of training should be mentioned to avoid confusion as to "why did they do it like this". List technologies and give overview how they will connect to each other. If possible mention alternatives, while being open about what you can support and what's outside of mentors competencies. If you can showcase how the architecture will grow stage by stage it's great to showcase, but people may not have enough context to appreciate it yet. 
 
-# Q&A - 60min, ends with last participant leaving the call, be available at least for the set time limit in communication platform
+# Q&A - 60min
+Ends with last participant leaving the call, be available at least for the set time limit in communication platform
